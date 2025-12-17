@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang=en>
+  <head>
+    <title>ImportError: Missing optional dependency &#39;openpyxl&#39;.  Use pip or conda to install openpyxl.
+ // Werkzeug Debugger</title>
+    <link rel="stylesheet" href="?__debugger__=yes&amp;cmd=resource&amp;f=style.css">
+    <link rel="shortcut icon"
+        href="?__debugger__=yes&amp;cmd=resource&amp;f=console.png">
+    <script src="?__debugger__=yes&amp;cmd=resource&amp;f=debugger.js"></script>
+    <script>
+      var CONSOLE_MODE = false,
+          EVALEX = true,
+          EVALEX_TRUSTED = false,
+          SECRET = "XmA9AnRPtcTeVuhhjVEL";
+    </script>
+  </head>
+  <body style="background-color: #fff">
+    <div class="debugger">
+<h1>ImportError</h1>
+<div class="detail">
+  <p class="errormsg">ImportError: Missing optional dependency &#39;openpyxl&#39;.  Use pip or conda to install openpyxl.
+</p>
+</div>
+<h2 class="traceback">Traceback <em>(most recent call last)</em></h2>
+<div class="traceback">
+  <h3></h3>
+  <ul><li><div class="frame" id="frame-2315698387712">
+  <h4>File <cite class="filename">"C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\pandas\compat\_optional.py"</cite>,
+      line <em class="line">135</em>,
+      in <code class="function">import_optional_dependency</code></h4>
+  <div class="source library"><pre class="line before"><span class="ws">    </span>msg = (</pre>
+<pre class="line before"><span class="ws">        </span>f&#34;Missing optional dependency &#39;{install_name}&#39;. {extra} &#34;</pre>
+<pre class="line before"><span class="ws">        </span>f&#34;Use pip or conda to install {install_name}.&#34;</pre>
+<pre class="line before"><span class="ws">    </span>)</pre>
+<pre class="line before"><span class="ws">    </span>try:</pre>
+<pre class="line current"><span class="ws">        </span>module = importlib.import_module(name)
+<span class="ws">        </span>         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</pre>
+<pre class="line after"><span class="ws">    </span>except ImportError:</pre>
+<pre class="line after"><span class="ws">        </span>if errors == &#34;raise&#34;:</pre>
+<pre class="line after"><span class="ws">            </span>raise ImportError(msg)</pre>
+<pre class="line after"><span class="ws">        </span>return None</pre>
+<pre class="line after"><span class="ws"></span> </pre></div>
+</div>
+
+<li><div class="frame" id="frame-2315698387872">
+  <h4>File <cite class="filename">"C:\Users\di_po\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py"</cite>,
+      line <em class="line">88</em>,
+      in <code class="function">import_module</code></h4>
+  <div class="source library"><pre class="line before"><span class="ws">                            </span>f&#34;relative import for {name!r}&#34;)</pre>
+<pre class="line before"><span class="ws">        </span>for character in name:</pre>
+<pre class="line before"><span class="ws">            </span>if character != &#39;.&#39;:</pre>
+<pre class="line before"><span class="ws">                </span>break</pre>
+<pre class="line before"><span class="ws">            </span>level += 1</pre>
+<pre class="line current"><span class="ws">    </span>return _bootstrap._gcd_import(name[level:], package, level)
+<span class="ws">    </span>       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</pre>
+<pre class="line after"><span class="ws"></span> </pre>
+<pre class="line after"><span class="ws"></span> </pre>
+<pre class="line after"><span class="ws"></span>_RELOADING = {}</pre>
+<pre class="line after"><span class="ws"></span> </pre>
+<pre class="line after"><span class="ws"></span> </pre></div>
+</div>
+
+<li><div class="frame" id="frame-2315698388032">
+  <h4>File <cite class="filename">"&lt;frozen importlib._bootstrap&gt;"</cite>,
+      line <em class="line">1398</em>,
+      in <code class="function">_gcd_import</code></h4>
+  <div class="source "></div>
+</div>
+
+<li><div class="frame" id="frame-2315698388192">
+  <h4>File <cite class="filename">"&lt;frozen importlib._bootstrap&gt;"</cite>,
+      line <em class="line">1371</em>,
+      in <code class="function">_find_and_load</code></h4>
+  <div class="source "></div>
+</div>
+
+<li><div class="frame" id="frame-2315698388352">
+  <h4>File <cite class="filename">"&lt;frozen importlib._bootstrap&gt;"</cite>,
+      line <em class="line">1335</em>,
+      in <code class="function">_find_and_load_unlocked</code></h4>
+  <div class="source "></div>
+</div>
+
+<li><div class="exc-divider">During handling of the above exception, another exception occurred:</div>
+<li><div class="frame" id="frame-2315698384992">
+  <h4>File <cite class="filename">"C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py"</cite>,
+      line <em class="line">1536</em>,
+      in <code class="function">__call__</code></h4>
+  <div class="source library"><pre class="line before"><span class="ws">    </span>) -&gt; cabc.Iterable[bytes]:</pre>
+<pre class="line before"><span class="ws">        </span>&#34;&#34;&#34;The WSGI server calls the Flask application object as the</pre>
+<pre class="line before"><span class="ws">        </span>WSGI application. This calls :meth:`wsgi_app`, which can be</pre>
+<pre class="line before"><span class="ws">        </span>wrapped to apply middleware.</pre>
+<pre class="line before"><span class="ws">        </span>&#34;&#34;&#34;</pre>
+<pre class="line current"><span class="ws">        </span>return self.wsgi_app(environ, start_response)
+<span class="ws">        </span>       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</pre></div>
+</div>
+
+<li><div class="frame" id="frame-2315698384512">
+  <h4>File <cite class="filename">"C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py"</cite>,
+      line <em class="line">1514</em>,
+      in <code class="function">wsgi_app</code></h4>
+  <div class="source library"><pre class="line before"><span class="ws">            </span>try:</pre>
+<pre class="line before"><span class="ws">                </span>ctx.push()</pre>
+<pre class="line before"><span class="ws">                </span>response = self.full_dispatch_request()</pre>
+<pre class="line before"><span class="ws">            </span>except Exception as e:</pre>
+<pre class="line before"><span class="ws">                </span>error = e</pre>
+<pre class="line current"><span class="ws">                </span>response = self.handle_exception(e)
+<span class="ws">                </span>           ^^^^^^^^^^^^^^^^^^^^^^^^</pre>
+<pre class="line after"><span class="ws">            </span>except:  # noqa: B001</pre>
+<pre class="line after"><span class="ws">                </span>error = sys.exc_info()[1]</pre>
+<pre class="line after"><span class="ws">                </span>raise</pre>
+<pre class="line after"><span class="ws">            </span>return response(environ, start_response)</pre>
+<pre class="line after"><span class="ws">        </span>finally:</pre></div>
+</div>
+
+<li><div class="frame" id="frame-2315698385632">
+  <h4>File <cite class="filename">"C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask_cors\extension.py"</cite>,
+      line <em class="line">176</em>,
+      in <code class="function">wrapped_function</code></h4>
+  <div class="source library"><pre class="line before"><span class="ws">        </span># These error handlers will still respect the behavior of the route</pre>
+<pre class="line before"><span class="ws">        </span>if options.get(&#34;intercept_exceptions&#34;, True):</pre>
+<pre class="line before"><span class="ws"></span> </pre>
+<pre class="line before"><span class="ws">            </span>def _after_request_decorator(f):</pre>
+<pre class="line before"><span class="ws">                </span>def wrapped_function(*args, **kwargs):</pre>
+<pre class="line current"><span class="ws">                    </span>return cors_after_request(app.make_response(f(*args, **kwargs)))
+<span class="ws">                    </span>                                            ^^^^^^^^^^^^^^^^^^</pre>
+<pre class="line after"><span class="ws"></span> </pre>
+<pre class="line after"><span class="ws">                </span>return wrapped_function</pre>
+<pre class="line after"><span class="ws"></span> </pre>
+<pre class="line after"><span class="ws">            </span>if hasattr(app, &#34;handle_exception&#34;):</pre>
+<pre class="line after"><span class="ws">                </span>app.handle_exception = _after_request_decorator(app.handle_exception)</pre></div>
+</div>
+
+<li><div class="frame" id="frame-2315698385792">
+  <h4>File <cite class="filename">"C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py"</cite>,
+      line <em class="line">1511</em>,
+      in <code class="function">wsgi_app</code></h4>
+  <div class="source library"><pre class="line before"><span class="ws">        </span>ctx = self.request_context(environ)</pre>
+<pre class="line before"><span class="ws">        </span>error: BaseException | None = None</pre>
+<pre class="line before"><span class="ws">        </span>try:</pre>
+<pre class="line before"><span class="ws">            </span>try:</pre>
+<pre class="line before"><span class="ws">                </span>ctx.push()</pre>
+<pre class="line current"><span class="ws">                </span>response = self.full_dispatch_request()
+<span class="ws">                </span>           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^</pre>
+<pre class="line after"><span class="ws">            </span>except Exception as e:</pre>
+<pre class="line after"><span class="ws">                </span>error = e</pre>
+<pre class="line after"><span class="ws">                </span>response = self.handle_exception(e)</pre>
+<pre class="line after"><span class="ws">            </span>except:  # noqa: B001</pre>
+<pre class="line after"><span class="ws">                </span>error = sys.exc_info()[1]</pre></div>
+</div>
+
+<li><div class="frame" id="frame-2315698385952">
+  <h4>File <cite class="filename">"C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py"</cite>,
+      line <em class="line">919</em>,
+      in <code class="function">full_dispatch_request</code></h4>
+  <div class="source library"><pre class="line before"><span class="ws">            </span>request_started.send(self, _async_wrapper=self.ensure_sync)</pre>
+<pre class="line before"><span class="ws">            </span>rv = self.preprocess_request()</pre>
+<pre class="line before"><span class="ws">            </span>if rv is None:</pre>
+<pre class="line before"><span class="ws">                </span>rv = self.dispatch_request()</pre>
+<pre class="line before"><span class="ws">        </span>except Exception as e:</pre>
+<pre class="line current"><span class="ws">            </span>rv = self.handle_user_exception(e)
+<span class="ws">            </span>     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</pre>
+<pre class="line after"><span class="ws">        </span>return self.finalize_request(rv)</pre>
+<pre class="line after"><span class="ws"></span> </pre>
+<pre class="line after"><span class="ws">    </span>def finalize_request(</pre>
+<pre class="line after"><span class="ws">        </span>self,</pre>
+<pre class="line after"><span class="ws">        </span>rv: ft.ResponseReturnValue | HTTPException,</pre></div>
+</div>
+
+<li><div class="frame" id="frame-2315698386112">
+  <h4>File <cite class="filename">"C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask_cors\extension.py"</cite>,
+      line <em class="line">176</em>,
+      in <code class="function">wrapped_function</code></h4>
+  <div class="source library"><pre class="line before"><span class="ws">        </span># These error handlers will still respect the behavior of the route</pre>
+<pre class="line before"><span class="ws">        </span>if options.get(&#34;intercept_exceptions&#34;, True):</pre>
+<pre class="line before"><span class="ws"></span> </pre>
+<pre class="line before"><span class="ws">            </span>def _after_request_decorator(f):</pre>
+<pre class="line before"><span class="ws">                </span>def wrapped_function(*args, **kwargs):</pre>
+<pre class="line current"><span class="ws">                    </span>return cors_after_request(app.make_response(f(*args, **kwargs)))
+<span class="ws">                    </span>                                            ^^^^^^^^^^^^^^^^^^</pre>
+<pre class="line after"><span class="ws"></span> </pre>
+<pre class="line after"><span class="ws">                </span>return wrapped_function</pre>
+<pre class="line after"><span class="ws"></span> </pre>
+<pre class="line after"><span class="ws">            </span>if hasattr(app, &#34;handle_exception&#34;):</pre>
+<pre class="line after"><span class="ws">                </span>app.handle_exception = _after_request_decorator(app.handle_exception)</pre></div>
+</div>
+
+<li><div class="frame" id="frame-2315698386272">
+  <h4>File <cite class="filename">"C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py"</cite>,
+      line <em class="line">917</em>,
+      in <code class="function">full_dispatch_request</code></h4>
+  <div class="source library"><pre class="line before"><span class="ws"></span> </pre>
+<pre class="line before"><span class="ws">        </span>try:</pre>
+<pre class="line before"><span class="ws">            </span>request_started.send(self, _async_wrapper=self.ensure_sync)</pre>
+<pre class="line before"><span class="ws">            </span>rv = self.preprocess_request()</pre>
+<pre class="line before"><span class="ws">            </span>if rv is None:</pre>
+<pre class="line current"><span class="ws">                </span>rv = self.dispatch_request()
+<span class="ws">                </span>     ^^^^^^^^^^^^^^^^^^^^^^^</pre>
+<pre class="line after"><span class="ws">        </span>except Exception as e:</pre>
+<pre class="line after"><span class="ws">            </span>rv = self.handle_user_exception(e)</pre>
+<pre class="line after"><span class="ws">        </span>return self.finalize_request(rv)</pre>
+<pre class="line after"><span class="ws"></span> </pre>
+<pre class="line after"><span class="ws">    </span>def finalize_request(</pre></div>
+</div>
+
+<li><div class="frame" id="frame-2315698386432">
+  <h4>File <cite class="filename">"C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py"</cite>,
+      line <em class="line">902</em>,
+      in <code class="function">dispatch_request</code></h4>
+  <div class="source library"><pre class="line before"><span class="ws">            </span>and req.method == &#34;OPTIONS&#34;</pre>
+<pre class="line before"><span class="ws">        </span>):</pre>
+<pre class="line before"><span class="ws">            </span>return self.make_default_options_response()</pre>
+<pre class="line before"><span class="ws">        </span># otherwise dispatch to the handler for that endpoint</pre>
+<pre class="line before"><span class="ws">        </span>view_args: dict[str, t.Any] = req.view_args  # type: ignore[assignment]</pre>
+<pre class="line current"><span class="ws">        </span>return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+<span class="ws">        </span>       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</pre>
+<pre class="line after"><span class="ws"></span> </pre>
+<pre class="line after"><span class="ws">    </span>def full_dispatch_request(self) -&gt; Response:</pre>
+<pre class="line after"><span class="ws">        </span>&#34;&#34;&#34;Dispatches the request and on top of that performs request</pre>
+<pre class="line after"><span class="ws">        </span>pre and postprocessing as well as HTTP exception catching and</pre>
+<pre class="line after"><span class="ws">        </span>error handling.</pre></div>
+</div>
+
+<li><div class="frame" id="frame-2315698386592">
+  <h4>File <cite class="filename">"C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\main.py"</cite>,
+      line <em class="line">17</em>,
+      in <code class="function">simular</code></h4>
+  <div class="source "><pre class="line before"><span class="ws"></span>def health():</pre>
+<pre class="line before"><span class="ws">    </span>return jsonify(status=&#34;ok&#34;)</pre>
+<pre class="line before"><span class="ws"></span> </pre>
+<pre class="line before"><span class="ws"></span>@app.route(&#34;/simular&#34;, methods=[&#34;POST&#34;])</pre>
+<pre class="line before"><span class="ws"></span>def simular():</pre>
+<pre class="line current"><span class="ws">    </span>return service.simular(request)
+<span class="ws">    </span>       ^^^^^^^^^^^^^^^^^^^^^^^^</pre>
+<pre class="line after"><span class="ws"></span> </pre>
+<pre class="line after"><span class="ws"></span>if __name__ == &#34;__main__&#34;:</pre>
+<pre class="line after"><span class="ws">    </span>app.run(debug=True)</pre></div>
+</div>
+
+<li><div class="frame" id="frame-2315698386912">
+  <h4>File <cite class="filename">"C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\services\calculator.py"</cite>,
+      line <em class="line">29</em>,
+      in <code class="function">simular</code></h4>
+  <div class="source "><pre class="line before"><span class="ws">        </span>if not request.form.get(&#34;ibs&#34;):</pre>
+<pre class="line before"><span class="ws">            </span>ibs = requests.get()</pre>
+<pre class="line before"><span class="ws"></span> </pre>
+<pre class="line before"><span class="ws">        </span>tributo_novo = cbs + ibs</pre>
+<pre class="line before"><span class="ws"></span> </pre>
+<pre class="line current"><span class="ws">        </span>df = pd.read_excel(file)
+<span class="ws">        </span>     ^^^^^^^^^^^^^^^^^^^</pre>
+<pre class="line after"><span class="ws">        </span>pdb.set_trace()</pre>
+<pre class="line after"><span class="ws"></span> </pre>
+<pre class="line after"><span class="ws"></span> </pre></div>
+</div>
+
+<li><div class="frame" id="frame-2315698387072">
+  <h4>File <cite class="filename">"C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\pandas\io\excel\_base.py"</cite>,
+      line <em class="line">495</em>,
+      in <code class="function">read_excel</code></h4>
+  <div class="source library"><pre class="line before"><span class="ws">    </span>if engine_kwargs is None:</pre>
+<pre class="line before"><span class="ws">        </span>engine_kwargs = {}</pre>
+<pre class="line before"><span class="ws"></span> </pre>
+<pre class="line before"><span class="ws">    </span>if not isinstance(io, ExcelFile):</pre>
+<pre class="line before"><span class="ws">        </span>should_close = True</pre>
+<pre class="line current"><span class="ws">        </span>io = ExcelFile(
+<span class="ws">        </span>     </pre>
+<pre class="line after"><span class="ws">            </span>io,</pre>
+<pre class="line after"><span class="ws">            </span>storage_options=storage_options,</pre>
+<pre class="line after"><span class="ws">            </span>engine=engine,</pre>
+<pre class="line after"><span class="ws">            </span>engine_kwargs=engine_kwargs,</pre>
+<pre class="line after"><span class="ws">        </span>)</pre></div>
+</div>
+
+<li><div class="frame" id="frame-2315698387232">
+  <h4>File <cite class="filename">"C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\pandas\io\excel\_base.py"</cite>,
+      line <em class="line">1567</em>,
+      in <code class="function">__init__</code></h4>
+  <div class="source library"><pre class="line before"><span class="ws"></span> </pre>
+<pre class="line before"><span class="ws">        </span>assert engine is not None</pre>
+<pre class="line before"><span class="ws">        </span>self.engine = engine</pre>
+<pre class="line before"><span class="ws">        </span>self.storage_options = storage_options</pre>
+<pre class="line before"><span class="ws"></span> </pre>
+<pre class="line current"><span class="ws">        </span>self._reader = self._engines[engine](
+<span class="ws">        </span>               </pre>
+<pre class="line after"><span class="ws">            </span>self._io,</pre>
+<pre class="line after"><span class="ws">            </span>storage_options=storage_options,</pre>
+<pre class="line after"><span class="ws">            </span>engine_kwargs=engine_kwargs,</pre>
+<pre class="line after"><span class="ws">        </span>)</pre>
+<pre class="line after"><span class="ws"></span> </pre></div>
+</div>
+
+<li><div class="frame" id="frame-2315698387392">
+  <h4>File <cite class="filename">"C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\pandas\io\excel\_openpyxl.py"</cite>,
+      line <em class="line">552</em>,
+      in <code class="function">__init__</code></h4>
+  <div class="source library"><pre class="line before"><span class="ws">            </span>Object to be parsed.</pre>
+<pre class="line before"><span class="ws">        </span>{storage_options}</pre>
+<pre class="line before"><span class="ws">        </span>engine_kwargs : dict, optional</pre>
+<pre class="line before"><span class="ws">            </span>Arbitrary keyword arguments passed to excel engine.</pre>
+<pre class="line before"><span class="ws">        </span>&#34;&#34;&#34;</pre>
+<pre class="line current"><span class="ws">        </span>import_optional_dependency(&#34;openpyxl&#34;)
+<span class="ws">        </span>^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</pre>
+<pre class="line after"><span class="ws">        </span>super().__init__(</pre>
+<pre class="line after"><span class="ws">            </span>filepath_or_buffer,</pre>
+<pre class="line after"><span class="ws">            </span>storage_options=storage_options,</pre>
+<pre class="line after"><span class="ws">            </span>engine_kwargs=engine_kwargs,</pre>
+<pre class="line after"><span class="ws">        </span>)</pre></div>
+</div>
+
+<li><div class="frame" id="frame-2315698387552">
+  <h4>File <cite class="filename">"C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\pandas\compat\_optional.py"</cite>,
+      line <em class="line">138</em>,
+      in <code class="function">import_optional_dependency</code></h4>
+  <div class="source library"><pre class="line before"><span class="ws">    </span>)</pre>
+<pre class="line before"><span class="ws">    </span>try:</pre>
+<pre class="line before"><span class="ws">        </span>module = importlib.import_module(name)</pre>
+<pre class="line before"><span class="ws">    </span>except ImportError:</pre>
+<pre class="line before"><span class="ws">        </span>if errors == &#34;raise&#34;:</pre>
+<pre class="line current"><span class="ws">            </span>raise ImportError(msg)
+<span class="ws">            </span>^^^^^^^^^^^^^^^^^^^^^^</pre>
+<pre class="line after"><span class="ws">        </span>return None</pre>
+<pre class="line after"><span class="ws"></span> </pre>
+<pre class="line after"><span class="ws">    </span># Handle submodules: if we have submodule, grab parent module from sys.modules</pre>
+<pre class="line after"><span class="ws">    </span>parent = name.split(&#34;.&#34;)[0]</pre>
+<pre class="line after"><span class="ws">    </span>if parent != name:</pre></div>
+</div>
+</ul>
+  <blockquote>ImportError: Missing optional dependency &#39;openpyxl&#39;.  Use pip or conda to install openpyxl.
+</blockquote>
+</div>
+
+<div class="plain">
+    <p>
+      This is the Copy/Paste friendly version of the traceback.
+    </p>
+    <textarea cols="50" rows="10" name="code" readonly>Traceback (most recent call last):
+  File &#34;C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\pandas\compat\_optional.py&#34;, line 135, in import_optional_dependency
+    module = importlib.import_module(name)
+  File &#34;C:\Users\di_po\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py&#34;, line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &#34;&lt;frozen importlib._bootstrap&gt;&#34;, line 1398, in _gcd_import
+  File &#34;&lt;frozen importlib._bootstrap&gt;&#34;, line 1371, in _find_and_load
+  File &#34;&lt;frozen importlib._bootstrap&gt;&#34;, line 1335, in _find_and_load_unlocked
+ModuleNotFoundError: No module named &#39;openpyxl&#39;
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File &#34;C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py&#34;, line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &#34;C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py&#34;, line 1514, in wsgi_app
+    response = self.handle_exception(e)
+  File &#34;C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask_cors\extension.py&#34;, line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File &#34;C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py&#34;, line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File &#34;C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py&#34;, line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File &#34;C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask_cors\extension.py&#34;, line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File &#34;C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py&#34;, line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File &#34;C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py&#34;, line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File &#34;C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\main.py&#34;, line 17, in simular
+    return service.simular(request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^
+  File &#34;C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\services\calculator.py&#34;, line 29, in simular
+    df = pd.read_excel(file)
+  File &#34;C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\pandas\io\excel\_base.py&#34;, line 495, in read_excel
+    io = ExcelFile(
+    
+  File &#34;C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\pandas\io\excel\_base.py&#34;, line 1567, in __init__
+    self._reader = self._engines[engine](
+    
+  File &#34;C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\pandas\io\excel\_openpyxl.py&#34;, line 552, in __init__
+    import_optional_dependency(&#34;openpyxl&#34;)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File &#34;C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\pandas\compat\_optional.py&#34;, line 138, in import_optional_dependency
+    raise ImportError(msg)
+ImportError: Missing optional dependency &#39;openpyxl&#39;.  Use pip or conda to install openpyxl.
+</textarea>
+</div>
+<div class="explanation">
+  The debugger caught an exception in your WSGI application.  You can now
+  look at the traceback which led to the error.  <span class="nojavascript">
+  If you enable JavaScript you can also use additional features such as code
+  execution (if the evalex feature is enabled), automatic pasting of the
+  exceptions and much more.</span>
+</div>
+      <div class="footer">
+        Brought to you by <strong class="arthur">DON'T PANIC</strong>, your
+        friendly Werkzeug powered traceback interpreter.
+      </div>
+    </div>
+
+    <div class="pin-prompt">
+      <div class="inner">
+        <h3>Console Locked</h3>
+        <p>
+          The console is locked and needs to be unlocked by entering the PIN.
+          You can find the PIN printed out on the standard output of your
+          shell that runs the server.
+        <form>
+          <p>PIN:
+            <input type=text name=pin size=14>
+            <input type=submit name=btn value="Confirm Pin">
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
+
+<!--
+
+Traceback (most recent call last):
+  File "C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\pandas\compat\_optional.py", line 135, in import_optional_dependency
+    module = importlib.import_module(name)
+  File "C:\Users\di_po\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1398, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1335, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'openpyxl'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\main.py", line 17, in simular
+    return service.simular(request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\services\calculator.py", line 29, in simular
+    df = pd.read_excel(file)
+  File "C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\pandas\io\excel\_base.py", line 495, in read_excel
+    io = ExcelFile(
+    
+  File "C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\pandas\io\excel\_base.py", line 1567, in __init__
+    self._reader = self._engines[engine](
+    
+  File "C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\pandas\io\excel\_openpyxl.py", line 552, in __init__
+    import_optional_dependency("openpyxl")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\di_po\OneDrive\Documentos\MAIN\PROJETOS\Projetos Alheios\calc-reforma-tributaria-ljcf\app\backend\venv\Lib\site-packages\pandas\compat\_optional.py", line 138, in import_optional_dependency
+    raise ImportError(msg)
+ImportError: Missing optional dependency 'openpyxl'.  Use pip or conda to install openpyxl.
+
+
+-->
